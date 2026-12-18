@@ -59,6 +59,20 @@ flowchart TD
 
 ---
 
+## Repository Structure
+
+```text
+Provenance/
+├── api/                 # HTTP API layer
+├── app/                 # Application interface and core flows
+├── data/                # Local data and migration assets
+├── docs/                # Project documentation
+├── tools/               # Development and maintenance utilities
+├── tests and smoke_*.py # Automated and smoke checks
+├── pyproject.toml       # Python project configuration
+├── requirements.txt     # Runtime dependencies
+└── README.md
+```
 ## Quick Start
 
 ### 1. Windows PowerShell
